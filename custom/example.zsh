@@ -27,6 +27,9 @@ alias vz="nvim ~/.zshrc"
 alias vc="nvim ~/.claude/CLAUDE.md"
 alias vm="nvim"
 alias vp="nvim ~/.config/nvim/lua/custom/plugins/init.lua"
+alias vv="nvim ~/.config/nvim/"
+alias va="nvim ~/.config/alacritty/"
+alias vo="nvim $HOME/.oh-my-zsh/"
 
 # Some other useful aliases
 
@@ -146,7 +149,6 @@ source /opt/homebrew/share/powerlevel10k/powerlevel10k.zsh-theme
 export PATH="$HOME/bin:$PATH"
 
 alias vl='nvim ~/.config/nvim/init.lua'
-alias vo='nvim ~/.config/lua/opts.lua'
 
 export PATH="$HOME/tools/node-v14.15.4-linux-x64/bin:$PATH"
 eval "$(~/.local/bin/mise activate)"
