@@ -29,7 +29,7 @@ alias vm="nvim"
 alias vp="nvim ~/.config/nvim/lua/custom/plugins/init.lua"
 alias vv="nvim ~/.config/nvim/"
 alias va="nvim ~/.config/alacritty/"
-alias vo="nvim $HOME/.oh-my-zsh/"
+alias vo="nvim $HOME/.config/ohmyzsh-config/"
 
 # Some other useful aliases
 
@@ -161,3 +161,7 @@ export NVM_DIR="$HOME/.nvm"
 precmd() {
   print -Pn "\e]0;%n@%m: %~\a"
 }
+
+# API Keys for CodeCompanion.nvim
+export DEEPSEEK_API_KEY='sk-170737154aa0409d89259c4fca0b5d0d'
+export ANTHROPIC_API_KEY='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'
